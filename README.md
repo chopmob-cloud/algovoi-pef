@@ -293,3 +293,12 @@ https://docs.algovoi.co.uk/canonicalisation-substrate
 ```
 
 The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#adopt-the-substrate
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-settlement-attestation`](https://github.com/chopmob-cloud/algovoi-settlement-attestation): the settlement attestation format
+- [`algovoi-refund-receipt`](https://github.com/chopmob-cloud/algovoi-refund-receipt): the refund receipt format
+- [`algovoi-cancellation-receipt`](https://github.com/chopmob-cloud/algovoi-cancellation-receipt): the mandate cancellation receipt format
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
