@@ -297,11 +297,12 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 ## Related
 
 <!-- related:begin -->
+
 Part of the AlgoVoi **payments** category — [browse the payments category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Apayments).
 
-- [`algovoi-settlement-attestation`](https://github.com/chopmob-cloud/algovoi-settlement-attestation): the settlement attestation format
-- [`algovoi-refund-receipt`](https://github.com/chopmob-cloud/algovoi-refund-receipt): the refund receipt format
-- [`algovoi-cancellation-receipt`](https://github.com/chopmob-cloud/algovoi-cancellation-receipt): the mandate cancellation receipt format
+- `algovoi-settlement-attestation`: the settlement attestation format
+- `algovoi-refund-receipt`: the refund receipt format
+- `algovoi-cancellation-receipt`: the mandate cancellation receipt format
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
 - [`AlgoVoi-Platform-Adapters`](https://github.com/chopmob-cloud/AlgoVoi-Platform-Adapters): AlgoVoi apps & adapters — ecommerce, marketplace, AI-agent
 - [`algovoi-recurr`](https://github.com/chopmob-cloud/algovoi-recurr): Open format and method for AlgoVoi Recurr Tier 2 standing authorities
